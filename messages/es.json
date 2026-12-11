@@ -1,61 +1,97 @@
 {
-    "hero": {
-        "greeting": "¡Hola! Soy David Carmona Arrabal",
-        "description": "Desarrollador web apasionado por crear experiencias modernas, rápidas y accesibles usando tecnologías como Next.js, React, TypeScript y más."
+  "metadata": {
+    "title": "David Carmona Arrabal · Desarrollador Full Stack",
+    "description": "Portfolio de David Carmona Arrabal, desarrollador web full stack especializado en Next.js, React y TypeScript."
+  },
+  "nav": {
+    "home": "Inicio",
+    "about": "Sobre mí",
+    "projects": "Proyectos",
+    "stack": "Stack",
+    "contact": "Contacto",
+    "openMenu": "Abrir menú",
+    "closeMenu": "Cerrar menú",
+    "toggleTheme": "Cambiar tema claro/oscuro",
+    "language": "Idioma",
+    "skipToContent": "Saltar al contenido"
+  },
+  "hero": {
+    "badge": "Disponible para nuevos proyectos",
+    "greeting": "Hola, soy",
+    "role": "Desarrollador Full Stack",
+    "description": "Desarrollador web apasionado por crear experiencias modernas, rápidas y accesibles con tecnologías como Next.js, React, TypeScript y más.",
+    "ctaProjects": "Ver proyectos",
+    "ctaContact": "Contactar",
+    "photoAlt": "Foto de David Carmona Arrabal",
+    "scroll": "Desliza"
+  },
+  "about": {
+    "eyebrow": "Sobre mí",
+    "title": "Construyo cosas para la web, de la base de datos al píxel",
+    "paragraph1": "Soy un apasionado del desarrollo web con experiencia en tecnologías como <b>TypeScript, JavaScript o Java</b>. Me encanta construir interfaces limpias, eficientes y visualmente atractivas.",
+    "paragraph2": "Tengo <b>23 años</b> y un gran interés por seguir aprendiendo constantemente. Me considero una persona <em>curiosa y entusiasta</em> de la tecnología.",
+    "paragraph3": "Disfruto especialmente del <b>backend</b>, aunque también exploro el frontend para entender todo el ecosistema. Además, he trabajado con lenguajes como <b>Java</b> y <b>Python</b>, lo que ha despertado en mí el interés por el <b>desarrollo multiplataforma</b>.",
+    "stackTitle": "Stack principal",
+    "stats": {
+      "age": "años",
+      "projects": "proyectos",
+      "technologies": "tecnologías"
     },
-    "about": {
-        "title": "Sobre mí",
-        "paragraph1": "Soy un apasionado del desarrollo web con experiencia en tecnologías como TypeScript, JavaScript o Java. Me encanta construir interfaces limpias, eficientes y visualmente atractivas.",
-        "paragraph2": "Tengo 22 años y un gran interés por seguir aprendiendo constantemente. Me considero una persona curiosa y entusiasta de la tecnología.",
-        "paragraph3": "Disfruto especialmente del backend, aunque también exploro el frontend para entender todo el ecosistema. Además, he trabajado con lenguajes como Java y Python, lo que ha despertado en mí el interés por el desarrollo multiplataforma."
+    "otherWorkTitle": "Otros trabajos",
+    "otherWorkDescription": "He colaborado en proyectos freelance, desarrollo de plugins y contribuciones a comunidades open-source. Siempre estoy abierto a nuevas oportunidades creativas."
+  },
+  "projects": {
+    "eyebrow": "Portfolio",
+    "title": "Mis proyectos",
+    "subtitle": "Una selección de webs que he diseñado y desarrollado.",
+    "featured": "Destacado",
+    "visit": "Visitar web",
+    "code": "Ver código",
+    "imageAlt": "Logotipo de {title}",
+    "kinds": {
+      "web": "Web"
     },
-    "projects": {
-        "title": "Mis proyectos",
-        "items": [
-            {
-                "title": "Portfolio",
-                "description": "Mi web personal creada con Next.js y Tailwind CSS. Busca mostrar todos mis proyectos, trabajos, exponer mi pasión por la programación en primer plano."
-            },
-            {
-                "title": "TCGShopFinder",
-                "description": "Web de reseñas de tiendas de TCG en toda España, hecha con Next.js, React y Tailwind CSS. Permite al usuario crear reseñas de tiendas, ver reseñas, solicitar la adición de nuevas tiendas, todo esto optando por un diseño atractivo, minimalista, y simple, pero acompañado de un motor de búsqueda bastante potente."
-            },
-            {
-                "title": "Un Viaje a Egipto",
-                "description": "Minijuego de parejas de cartas con la temática de JoJo's Bizarre Adventure y las cartas del Tarot. Hecho con JavaScript y HTML5 planos, acompañado de CSS, un pequeño proyecto de clase."
-            },
-            {
-                "title": "PNGMaker",
-                "description": "Aplicación de Java sencilla enfocada en pasarle un conjunto de imágenes con bordes blancos que quieras pasar a PNG. Se buscaba una herramienta para convertir decenas de imágenes con bordes en blanco en PNG de forma sencilla y parametrizable."
-            },
-            {
-                "title": "UNDERTALE/DELTARUNE Sprites Repository",
-                "description": "Web que recoge todos los sprites de UNDERTALE y DELTARUNE, por separación de personajes, zonas y juego, permitiendo descargarlas, todo desde una sencilla interfaz. Hecho con Next.js y Tailwind CSS"
-            },
-            {
-                "title": "Crea-me 3D",
-                "description": "Proyecto propio de impresión 3D, la web sirve como portfolio, despliegue de nuestros trabajos en el campo y herramientas de contacto con el cliente."
-            }
-        ]
-    },
-    "technologies": {
-        "title": "Tecnologías",
-        "groups": {
-            "Lenguajes": "Lenguajes",
-            "Frameworks": "Frameworks",
-            "Herramientas": "Herramientas",
-            "Otros": "Otros"
-        }
-    },
-    "otherWork": {
-        "title": "Otros trabajos",
-        "description": "He colaborado en proyectos freelance, desarrollo de plugins y contribuciones a comunidades open-source. Siempre estoy abierto a nuevas oportunidades creativas."
-    },
-    "contact": {
-        "title": "Contáctame",
-        "name": "Nombre",
-        "email": "Email",
-        "message": "Mensaje",
-        "send": "Enviar mensaje"
+    "items": {
+      "creame3d": {
+        "title": "Crea-me 3D",
+        "description": "Proyecto propio de impresión 3D. La web sirve como portfolio, escaparate de nuestros trabajos en el campo y herramienta de contacto con el cliente."
+      },
+      "utdrSprites": {
+        "title": "UNDERTALE/DELTARUNE Sprites Repository",
+        "description": "Web que recoge todos los sprites de UNDERTALE y DELTARUNE, separados por personaje, zona y juego, y permite descargarlos desde una interfaz sencilla."
+      }
     }
+  },
+  "technologies": {
+    "eyebrow": "Stack",
+    "title": "Tecnologías",
+    "subtitle": "Las herramientas con las que trabajo a diario y las que uso para crear contenido.",
+    "all": "Todas",
+    "groups": {
+      "languages": "Lenguajes",
+      "frameworks": "Frameworks",
+      "tools": "Herramientas",
+      "others": "Otros"
+    }
+  },
+  "contact": {
+    "eyebrow": "Contacto",
+    "title": "¿Hablamos?",
+    "subtitle": "¿Tienes un proyecto en mente o quieres colaborar? Escríbeme y te responderé lo antes posible.",
+    "name": "Nombre",
+    "email": "Email",
+    "message": "Mensaje",
+    "send": "Enviar mensaje",
+    "sending": "Enviando...",
+    "success": "¡Mensaje enviado con éxito! Te responderé pronto.",
+    "error": "Error al enviar el mensaje. Inténtalo más tarde.",
+    "emailLabel": "Email",
+    "phoneLabel": "Teléfono",
+    "socialLabel": "Redes"
+  },
+  "footer": {
+    "rights": "Todos los derechos reservados.",
+    "builtWith": "Hecho con Next.js y Tailwind CSS",
+    "backToTop": "Volver arriba"
+  }
 }

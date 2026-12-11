@@ -1,8 +1,9 @@
-// src/i18n/routing.ts
-export const locales = ['es', 'en'] as const;
+import { defineRouting } from 'next-intl/routing';
 
-export const routing = {
-  locales,
+export const routing = defineRouting({
+  locales: ['es', 'en'],
   defaultLocale: 'es',
-  localePrefix: 'always'
-} as const;
+  localePrefix: 'always',
+});
+
+export type Locale = (typeof routing.locales)[number];

@@ -1,61 +1,97 @@
 {
-    "hero": {
-        "greeting": "Hi! I'm David Carmona Arrabal",
-        "description": "Web developer passionate about creating modern, fast and accessible experiences using technologies like Next.js, React, TypeScript and more."
+  "metadata": {
+    "title": "David Carmona Arrabal · Full Stack Developer",
+    "description": "Portfolio of David Carmona Arrabal, a full stack web developer focused on Next.js, React and TypeScript."
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "projects": "Projects",
+    "stack": "Stack",
+    "contact": "Contact",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "toggleTheme": "Toggle light/dark theme",
+    "language": "Language",
+    "skipToContent": "Skip to content"
+  },
+  "hero": {
+    "badge": "Available for new projects",
+    "greeting": "Hi, I'm",
+    "role": "Full Stack Developer",
+    "description": "Web developer passionate about creating modern, fast and accessible experiences with technologies like Next.js, React, TypeScript and more.",
+    "ctaProjects": "View projects",
+    "ctaContact": "Get in touch",
+    "photoAlt": "Photo of David Carmona Arrabal",
+    "scroll": "Scroll"
+  },
+  "about": {
+    "eyebrow": "About me",
+    "title": "I build things for the web, from the database to the pixel",
+    "paragraph1": "I'm a passionate web developer with experience in technologies like <b>TypeScript, JavaScript or Java</b>. I love building clean, efficient and visually appealing interfaces.",
+    "paragraph2": "I'm <b>23 years old</b> and always eager to keep learning. I'm naturally <em>curious and enthusiastic</em> about technology.",
+    "paragraph3": "I particularly enjoy the <b>backend</b>, although I also explore the frontend to understand the full ecosystem. I've also worked with languages like <b>Java</b> and <b>Python</b>, which sparked my interest in <b>cross-platform development</b>.",
+    "stackTitle": "Main stack",
+    "stats": {
+      "age": "years old",
+      "projects": "projects",
+      "technologies": "technologies"
     },
-    "about": {
-        "title": "About Me",
-        "paragraph1": "I'm a passionate web developer with experience in technologies like TypeScript, JavaScript or Java. I love building clean, efficient, and visually appealing interfaces.",
-        "paragraph2": "I'm 22 years old and always eager to keep learning. I'm naturally curious and enthusiastic about technology.",
-        "paragraph3": "I particularly enjoy backend, although I also explore frontend to understand the full ecosystem. I've also worked with languages like Java and Python, which sparked my interest in cross plataform development."
+    "otherWorkTitle": "Other work",
+    "otherWorkDescription": "I've collaborated on freelance projects, plugin development and open-source communities. I'm always open to new creative opportunities."
+  },
+  "projects": {
+    "eyebrow": "Portfolio",
+    "title": "My projects",
+    "subtitle": "A selection of websites I've designed and built.",
+    "featured": "Featured",
+    "visit": "Visit site",
+    "code": "View code",
+    "imageAlt": "{title} logo",
+    "kinds": {
+      "web": "Web"
     },
-    "projects": {
-        "title": "My Projects",
-        "items": [
-            {
-                "title": "Portfolio",
-                "description": "My personal website built with Next.js and Tailwind CSS. It showcases my projects, work, and puts my passion for programming front and center."
-            },
-            {
-                "title": "TCGShopFinder",
-                "description": "Review site for TCG stores across Spain, built with Next.js, React, and Tailwind CSS. Users can leave reviews, view others, request new stores, all with a minimal yet powerful search experience."
-            },
-            {
-                "title": "A Journey to Egypt",
-                "description": "Card matching mini-game themed around JoJo's Bizarre Adventure and the Tarot. Created with vanilla JavaScript, HTML5, and CSS as a small class project."
-            },
-            {   
-                "title": "PNGMaker",
-                "description": "Simple Java application to convert images with white borders to transparent PNGs. Designed to batch-process images easily with customizable settings."
-            },
-            {
-                "title": "UNDERTALE/DELTARUNE Sprites Repository",
-                "description": "Website collecting all sprites from UNDERTALE and DELTARUNE, organized by characters, areas, and games, allowing easy browsing and downloads through a clean interface. Built with Next.js and Tailwind CSS."
-            },
-            {
-                "title": "Crea-me 3D",
-                "description": "A personal 3D printing project. The website serves as a portfolio, showcasing our work in the field and providing tools for client communication and contact."
-            }
-        ]
-    },
-    "technologies": {
-        "title": "Technologies",
-        "groups": {
-            "Lenguajes": "Languages",
-            "Frameworks": "Frameworks",
-            "Herramientas": "Tools",
-            "Otros": "Others"
-        }
-    },
-    "otherWork": {
-        "title": "Other Work",
-        "description": "I’ve collaborated on freelance projects, plugin development, and contributed to open-source communities. I’m always open to new creative opportunities."
-    },
-    "contact": {
-        "title": "Contact Me",
-        "name": "Name",
-        "email": "Email",
-        "message": "Message",
-        "send": "Send Message"
+    "items": {
+      "creame3d": {
+        "title": "Crea-me 3D",
+        "description": "My own 3D printing project. The website works as a portfolio, a showcase of our work in the field and a contact channel for clients."
+      },
+      "utdrSprites": {
+        "title": "UNDERTALE/DELTARUNE Sprites Repository",
+        "description": "A website collecting every sprite from UNDERTALE and DELTARUNE, organized by character, area and game, with downloads through a clean interface."
+      }
     }
+  },
+  "technologies": {
+    "eyebrow": "Stack",
+    "title": "Technologies",
+    "subtitle": "The tools I work with every day, and the ones I use to create content.",
+    "all": "All",
+    "groups": {
+      "languages": "Languages",
+      "frameworks": "Frameworks",
+      "tools": "Tools",
+      "others": "Others"
+    }
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Let's talk",
+    "subtitle": "Have a project in mind or want to collaborate? Drop me a message and I'll get back to you as soon as possible.",
+    "name": "Name",
+    "email": "Email",
+    "message": "Message",
+    "send": "Send message",
+    "sending": "Sending...",
+    "success": "Message sent! I'll get back to you soon.",
+    "error": "Something went wrong. Please try again later.",
+    "emailLabel": "Email",
+    "phoneLabel": "Phone",
+    "socialLabel": "Social"
+  },
+  "footer": {
+    "rights": "All rights reserved.",
+    "builtWith": "Built with Next.js and Tailwind CSS",
+    "backToTop": "Back to top"
+  }
 }

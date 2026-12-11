@@ -1,10 +1,8 @@
+import type { NextConfig } from 'next';
 import createNextIntlPlugin from 'next-intl/plugin';
 
-const withNextIntl = createNextIntlPlugin({
-  // Define aquí las rutas si lo deseas, o déjalo vacío si usas middleware
-});
+const withNextIntl = createNextIntlPlugin();
 
-export default withNextIntl({
-  experimental: {
-  }
-});
+const nextConfig: NextConfig = {};
+
+export default withNextIntl(nextConfig);
