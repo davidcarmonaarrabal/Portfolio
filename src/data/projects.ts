@@ -24,7 +24,8 @@ export const projects: Project[] = [
   },
   {
     id: 'utdrSprites',
-    url: 'https://www.utdrsprites.xyz/',
+    url: 'https://github.com/davidcarmonaarrabal/UTDRSpriteWeb',
+    isRepo: true,
     image: '/img/Undertale.png',
     kind: 'web',
     tags: ['Next.js', 'Tailwind CSS'],
