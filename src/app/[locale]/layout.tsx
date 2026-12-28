@@ -4,7 +4,8 @@ import { NextIntlClientProvider, hasLocale } from 'next-intl';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import { Exo_2, Geist, Geist_Mono, Orbitron } from 'next/font/google';
-import { routing } from '@/i18n/routing';
+import { routing, type Locale } from '@/i18n/routing';
+import { ogLocales, siteUrl } from '@/lib/site';
 import Providers from '@/components/providers';
 
 const geistSans = Geist({ variable: '--font-geist-sans', subsets: ['latin'] });
@@ -20,23 +21,41 @@ type Props = {
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
 }
-
+ 
 export async function generateMetadata({ params }: Omit<Props, 'children'>): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: 'metadata' });
 
+  const ogLocale = ogLocales[locale as Locale] ?? ogLocales[routing.defaultLocale];
+
   return {
-    metadataBase: new URL('https://davidca.es'),
+    metadataBase: new URL(siteUrl),
     title: t('title'),
     description: t('description'),
+    authors: [{ name: 'David Carmona Arrabal', url: siteUrl }],
     alternates: {
-      languages: Object.fromEntries(routing.locales.map((l) => [l, `/${l}`])),
+      canonical: `/${locale}`,
+      languages: {
+        ...Object.fromEntries(routing.locales.map((l) => [l, `/${l}`])),
+        'x-default': `/${routing.defaultLocale}`,
+      },
     },
     openGraph: {
       title: t('title'),
       description: t('description'),
-      locale,
-      type: 'website',
+      url: `/${locale}`,
+      siteName: 'David Carmona Arrabal',
+      locale: ogLocale,
+      alternateLocale: Object.values(ogLocales).filter((l) => l !== ogLocale),
+      type: 'profile',
+      firstName: 'David',
+      lastName: 'Carmona Arrabal',
+      images: [{ url: '/img/me.jpeg', width: 800, height: 800, alt: 'David Carmona Arrabal' }],
+    },
+    twitter: {
+      card: 'summary',
+      title: t('title'),
+      description: t('description'),
       images: ['/img/me.jpeg'],
     },
     icons: {
