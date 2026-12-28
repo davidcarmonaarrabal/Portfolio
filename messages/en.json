@@ -59,6 +59,14 @@
       "utdrSprites": {
         "title": "UNDERTALE/DELTARUNE Sprites Repository",
         "description": "A website collecting every sprite from UNDERTALE and DELTARUNE, organized by character, area and game, with downloads through a clean interface."
+      },
+      "fundario": {
+        "title": "Fundario",
+        "description": "A personal manager for completing the National Pokédex with Pokémon TCG cards: an album by generation, a physical binder view, a wishlist of missing cards and Excel import/export."
+      },
+      "tcgShopFinder": {
+        "title": "TCG Shop Finder",
+        "description": "A finder for trading card game shops: search, buy and review. An abandoned project kept as a sample; login and sign-up are not fully working."
       }
     }
   },

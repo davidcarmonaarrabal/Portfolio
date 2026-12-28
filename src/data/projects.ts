@@ -2,7 +2,7 @@ export type ProjectKind = 'web';
 
 export type Project = {
   /** Key inside `projects.items` in the messages files. */
-  id: 'creame3d' | 'utdrSprites';
+  id: 'creame3d' | 'utdrSprites' | 'fundario' | 'tcgShopFinder';
   url: string;
   /** Whether the link points to source code rather than a live site. */
   isRepo?: boolean;
@@ -29,5 +29,20 @@ export const projects: Project[] = [
     image: '/img/Undertale.png',
     kind: 'web',
     tags: ['Next.js', 'Tailwind CSS'],
+  },
+  {
+    id: 'fundario',
+    url: 'https://github.com/davidcarmonaarrabal/fundario',
+    isRepo: true,
+    image: '/img/fundario.png',
+    kind: 'web',
+    tags: ['React', 'Vite', 'Supabase', 'PWA'],
+  },
+  {
+    id: 'tcgShopFinder',
+    url: 'https://tcg-shop-backend-git-main-davidcarmonaarrabals-projects.vercel.app/',
+    image: '/img/tcgshopfinder.png',
+    kind: 'web',
+    tags: ['Next.js', 'Vercel'],
   },
 ];
