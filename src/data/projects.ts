@@ -41,7 +41,7 @@ export const projects: Project[] = [
   {
     id: 'tcgShopFinder',
     url: 'https://tcg-shop-backend-git-main-davidcarmonaarrabals-projects.vercel.app/',
-    image: '/img/tcgshopfinder.png',
+    image: '/img/tcgshopfinder-logo.png',
     kind: 'web',
     tags: ['Next.js', 'Vercel'],
   },
